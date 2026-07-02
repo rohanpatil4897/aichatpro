@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIChatPro - Home</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        header{
+            background:#1E3A8A;
+            color:white;
+            padding:18px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        header h2{
+            font-size:28px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            font-weight:bold;
+        }
+
+        .hero{
+            text-align:center;
+            padding:70px 20px;
+        }
+
+        .hero h1{
+            color:#1E3A8A;
+            font-size:45px;
+        }
+
+        .hero p{
+            color:#555;
+            margin-top:15px;
+            font-size:20px;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+            margin:40px;
+        }
+
+        .card{
+            width:260px;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.15);
+            text-align:center;
+        }
+
+        .card h3{
+            color:#1E3A8A;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            color:#666;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            padding:10px 20px;
+            background:#1E3A8A;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        footer{
+            background:#1E3A8A;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:60px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <h2>AIChatPro</h2>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Chatbot</a>
+        <a href="#">Notes</a>
+        <a href="#">About</a>
+        <a href="{% url 'logout' %}">Logout</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h1>Welcome to AIChatPro</h1>
+
+    <p>Your AI Assistant for Polytechnic Students</p>
+
+    <a href="#" class="btn">Start Chat</a>
+
+</section>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>🤖 AI Chatbot</h3>
+        <p>Ask questions about subjects, exams, and projects.</p>
+    </div>
+
+    <div class="card">
+        <h3>📚 Study Notes</h3>
+        <p>Quick notes for Diploma Engineering students.</p>
+    </div>
+
+    <div class="card">
+        <h3>📝 Previous Papers</h3>
+        <p>Access previous year question papers.</p>
+    </div>
+
+</div>
+
+<footer>
+
+    © 2026 AIChatPro | Polytechnic Student Assistant
+
+</footer>
+
+</body>
+</html>
